@@ -66,3 +66,4 @@ Yes. The deployment wizard includes a rollback option that writes an undo script
 Redgate, SQL Toolbelt, SQL Compare, and SQL Source Control are trademarks of Redgate Software Ltd. This page is an independent quick-start reference and is not affiliated with or endorsed by Redgate.
 
 <!-- m:a1d392c977 -->
+
